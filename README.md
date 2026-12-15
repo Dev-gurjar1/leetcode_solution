@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0001-two-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0200-number-of-islands/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0455-assign-cookies](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0455-assign-cookies/) | Easy |
 | [0525-contiguous-array](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0733-flood-fill](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0733-flood-fill/) | Easy |
@@ -108,4 +109,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0207-course-schedule/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0455-assign-cookies/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0455-assign-cookies/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0455-assign-cookies/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Dev-gurjar1/leetcode_solution/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
